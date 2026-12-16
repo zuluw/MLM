@@ -1,4 +1,4 @@
-# Machine Learning & Deep Learning Labs
+# Machine Learning Methods
 
 A collection of laboratory works covering Python fundamentals, classical machine learning algorithms, and deep neural networks.
 
